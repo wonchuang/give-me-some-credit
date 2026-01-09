@@ -1,0 +1,21 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+import warnings
+warnings.filterwarnings('ignore')
+
+from sklearn.model_selection import train_test_split, cross_val_score, StratifiedKFold
+from sklearn.preprocessing import StandardScaler, KBinsDiscretizer
+from sklearn.linear_model import LinearRegression
+from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
+from sklearn.metrics import (roc_auc_score, roc_curve, confusion_matrix, classification_report, precision_recall_curve, average_precision_score)
+#precision_recall_curve: PR曲线,输入真实标签和预测概率,返回三个数组：精确率、召回率和阈值。
+#average_precision_score: PR曲线下的面积，AP值越高，模型性能越好，取值范围为0到1。
+
+import toad
+from toad.transform import WOETransformer
+from toad.metrics import KS, F1, AUC
+import scorecardpy as sc
+import statsmodels.api as sm
+from scipy import stats
